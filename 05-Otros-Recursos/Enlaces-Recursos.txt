@@ -1,0 +1,12 @@
+RECURSOS DEL PROYECTO HANDY
+
+Estudiante: Michelle Jhovana Pari Mamani
+
+1. ASANA – Cronograma de actividades:
+https://app.asana.com/1/1220786376985162/project/1220771894550444/list/1220771894550461
+
+2. JIRA – Planificación del producto:
+https://unifranz-team-ibgiwdqg.atlassian.net/jira/software/projects/HANDY/boards/102/backlog
+
+3. GITHUB – Repositorio:
+https://github.com/eatemichellejhovanaparima-debug/ProyectoH3
